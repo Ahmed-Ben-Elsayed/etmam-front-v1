@@ -1,0 +1,652 @@
+{
+  "home": {
+    "header": {
+      "title": "Etmam",
+      "subtitle": "Your commercial and administrative services are easier and faster",
+      "description": "From company formation to licensing and business management, we provide integrated solutions with professionalism and speed.",
+      "buttonServices": "Explore Services",
+      "buttonContact": "Contact Us"
+    },
+    "navbar": {
+      "home": "Home",
+      "about": "About",
+      "legalServices": "Premium Residency",
+      "consultingServices": "Consulting Services",
+      "offers": "Offers",
+      "blog": "Blog",
+      "packages": "Packages"
+    },
+    "services": {
+      "heading": "Services that meet your needs",
+      "description": "At Etmam, we offer a range of commercial and administrative services designed to simplify your journey in establishing and managing your business efficiently and professionally.",
+      "viewMore": "View More",
+      "cards": {
+        "1": {
+          "title": "Company Formation",
+          "description": "A full service that includes document preparation, registration, and obtaining the commercial registration."
+        },
+        "2": {
+          "title": "Company Formation",
+          "description": "A full service that includes document preparation, registration, and obtaining the commercial registration."
+        },
+        "3": {
+          "title": "Company Formation",
+          "description": "A full service that includes document preparation, registration, and obtaining the commercial registration."
+        },
+        "4": {
+          "title": "Company Formation",
+          "description": "A full service that includes document preparation, registration, and obtaining the commercial registration."
+        },
+        "5": {
+          "title": "Company Formation",
+          "description": "A full service that includes document preparation, registration, and obtaining the commercial registration."
+        },
+        "6": {
+          "title": "Company Formation",
+          "description": "A full service that includes document preparation, registration, and obtaining the commercial registration."
+        }
+      }
+    },
+    "plans": {
+      "heading": "Flexible plans for all businesses",
+      "description": "Etmam offers a variety of packages that combine basic and advanced services so you can choose what fits your business size and stage.",
+      "monthly": "Monthly",
+      "yearly": "Yearly",
+      "viewPlans": "Browse Packages",
+      "cards": {
+        "1": {
+          "badge": "Starter",
+          "title": "Basic Package",
+          "price": "199",
+          "period": "SAR / Monthly",
+          "description": "Suitable for startups that need basic formation and procedures quickly and professionally.",
+          "features": [
+            "Company Formation",
+            "Commercial Registration",
+            "Tax File Setup"
+          ]
+        },
+        "2": {
+          "badge": "Popular",
+          "title": "Professional Package",
+          "price": "399",
+          "period": "SAR / Monthly",
+          "description": "A complete solution for medium companies that need operational follow-up and advanced administrative services.",
+          "features": [
+            "Company Formation",
+            "License Management",
+            "Government Follow-up"
+          ]
+        },
+        "3": {
+          "badge": "Enterprise",
+          "title": "Business Package",
+          "price": "699",
+          "period": "SAR / Monthly",
+          "description": "Designed for large companies that need integrated management and continuous support for all operational procedures.",
+          "features": [
+            "Full License Management",
+            "Regular Legal Consultations",
+            "Recruitment Services"
+          ]
+        }
+      }
+    },
+    "howRequest": {
+      "heading": "Simple steps to request your service",
+      "description": "At Etmam, we designed the service request process to be smooth and easy, starting with clear steps and ending with professional completion. Our goal is to provide you with a convenient and hassle-free experience that gives you peace of mind and fast, efficient service.",
+      "step1": {
+        "title": "Choose the Service",
+        "description": "Browse our varied services including company formation, licensing, and management. Choose what suits your need and our team will help you decide."
+      },
+      "step2": {
+        "title": "Submit Your Request Online",
+        "description": "Fill out the online form with simple, clear steps, then send your request directly through the website. We review the details quickly and start with you from the first step without complication."
+      },
+      "step3": {
+        "title": "Completion",
+        "description": "After reviewing the request, our specialized team begins executing the procedures quickly and professionally until your service is delivered complete and to your expectations."
+      },
+      "tagline": "Smoother process... faster completion"
+    },
+    "footer": {
+      "logoDescription": "Etmam... your first destination to get your work done with confidence and ease.",
+      "quickLinks": "Quick Links",
+      "linkHome": "Home",
+      "linkAbout": "About",
+      "linkServices": "Services",
+      "linkOffers": "Offers",
+      "linkBlog": "Blog",
+      "legalServicesHeading": "Top Premium Residency Services",
+      "legalServiceItem": "Company Formation",
+      "contactHeading": "Contact Us",
+      "email": "Etmam@gmail.com",
+      "phone": "(00) 0000-0000",
+      "whatsapp": "(00) 0000-0000",
+       "supportText":"Created by Ahmed Elsayed",
+      "legalText": "Privacy Policy Terms and Conditions"
+    },
+    "about": {
+      "smallTitle": "Who we are",
+      "sectionTitle": "Who we are",
+      "mainTitle": "Your journey in business formation and management starts here",
+      "description": "At Etmam, we provide integrated commercial and administrative services from company formation to license issuance, aiming to simplify procedures and deliver fast, reliable solutions that support our clients' success.",
+      "waveAlt": "wave",
+      "imageAlt": "About Us",
+      "counter": "10+",
+      "visionTitle": "Our Vision:",
+      "visionDesc": "To contribute to building a more accessible and professional business environment.",
+      "missionTitle": "Our Mission:",
+      "missionDesc": "Simplify procedures and deliver real value to customers.",
+      "buttonViewMore": "View More"
+    },
+    "blog": {
+      "sectionTitle": "Blog",
+      "description": "Follow the latest articles about entrepreneurship, Saudi regulations, and administrative tips that help you develop your business step by step.",
+      "categoriesTitle": "Categories",
+      "recentPostsTitle": "Recently",
+      "commentLabel": "comment",
+      "byLabel": "By",
+      "readTimeLabel": "reading time",
+      "readTimeSuffix": "min",
+      "searchPlaceholder": "Search articles",
+      "readMore": "Read more",
+      "cardMonthLabel": "Aug, 2023",
+      "commentSectionTitle": "Leave a comment",
+      "commentPlaceholderName": "Full name",
+      "commentPlaceholderEmail": "Email address",
+      "commentPlaceholderText": "Write your comment",
+      "commentSaveInfo": "Save my name, email, and website in this browser for the next time I comment.",
+      "commentButton": "Submit comment",
+      "cards": {
+        "1": {
+          "title": "3 tricks to attract your customers easily",
+          "date": "April 25, 2025",
+          "author": "Swag",
+          "day": "26"
+        },
+        "2": {
+          "title": "Why does content attract your audience?",
+          "date": "April 25, 2025",
+          "author": "Swag",
+          "day": "26"
+        },
+        "3": {
+          "title": "When it looks illogical or composed of random words.",
+          "date": "April 25, 2025",
+          "author": "Swag",
+          "day": "26"
+        }
+      },
+      "posts": {
+        "1": {
+          "category": "Entrepreneurship",
+          "badge": "Featured article",
+          "title": "How to build a content plan that brings your audience closer to your brand?",
+          "excerpt": "We share practical steps to help you turn your ideas into clear, organized content while maintaining a professional tone that convinces the audience and drives engagement.",
+          "date": "April 25, 2025",
+          "comments": "5",
+          "author": "Fatima Al-Sayed",
+          "readTime": "10",
+          "desc": "1. Define the legal entity type\nBefore you start, you need to choose the right company type (sole proprietorship, LLC, joint stock company... etc.). That choice determines your legal obligations and management structure.\n2. Reserve the trade name\nChoosing a distinct name is the first step to launch. Through the Ministry of Commerce platform, you can reserve your trade name electronically in minutes."
+        },
+        "2": {
+          "category": "Our culture",
+          "badge": "Tips",
+          "title": "How to write content that grabs attention and increases trust in your services?",
+          "excerpt": "From choosing the headline to crafting the conclusion, small details make a big difference in the reader experience and directly affect the engagement decision.",
+          "date": "April 22, 2025",
+          "comments": "2",
+          "author": "Fatima Al-Sayed",
+          "readTime": "10"
+        },
+        "3": {
+          "category": "Business travel",
+          "badge": "Management",
+          "title": "How do you organize your ideas and turn them into clear steps within your project?",
+          "excerpt": "Good organization helps reduce distraction, achieve steady progress, and create more consistent content or decisions with your daily goals.",
+          "date": "April 18, 2025",
+          "comments": "3",
+          "author": "Fatima Al-Sayed",
+          "readTime": "10"
+        }
+      },
+      "categories": {
+        "1": { "title": "Entrepreneurship" },
+        "2": { "title": "Saudi regulations" },
+        "3": { "title": "Administrative tips" },
+        "4": { "title": "Business development" }
+      },
+      "recentPosts": {
+        "1": {
+          "title": "How to choose the right service for your business growth?",
+          "date": "April 25, 2025",
+          "category": "Business travel"
+        },
+        "2": {
+          "title": "Common mistakes that delay content growth at the start",
+          "date": "April 22, 2025",
+          "category": "Business travel"
+        },
+        "3": {
+          "title": "Why you need a clear plan before publishing?",
+          "date": "April 18, 2025",
+          "category": "Business travel"
+        }
+      }
+    },
+    "advertisement": {
+      "title": "Try Etmam services and become part of building a more efficient circular economy",
+      "buttonStart": "Start Now"
+    },
+    "ads": {
+      "title": "Start your business journey toward a more sustainable and secure future",
+      "stats": {
+        "1": "Customer satisfaction rate",
+        "2": "Cities supporting delivery",
+        "3": "Trusted supplier and investor",
+        "4": "Recycled plastic materials"
+      }
+    },
+    "aboutPage": {
+      "headerTitle": "Who are we at Etmam?",
+      "headerDescription": "We are your trusted partner for company formation and integrated administrative solutions so you can focus on growing your business. Professional and fast execution.",
+      "successSection": {
+        "title": " success  foundation ",
+        "description": "At Etmam, we designed the service request process to be smooth and simple, starting with clear steps and ending with professional completion. Our goal is to provide a convenient, hassle-free experience that gives peace of mind and quick, efficient service.",
+        "visionTitle": "Our Vision",
+        "visionSubtitle": "Toward leadership in administrative and commercial services in the Kingdom",
+        "visionText": "At Etmam, we aspire to be the first and most trusted choice for entrepreneurs and companies in the Kingdom. Our vision centers on providing innovative and comprehensive solutions that simplify the journey of establishing and managing businesses, aligning with Saudi Vision 2030 toward a thriving economy based on excellence and efficiency. We believe our clients' success inspires us to continue developing our services and achieving leadership.",
+        "missionTitle": "Our Mission",
+        "missionSubtitle": "Reliable services that make your success easier",
+        "missionText": "Our mission at Etmam is to simplify and strengthen all administrative and commercial procedures, from company formation and license issuance to delivering professional business management solutions. We place the customer at the center of our priorities and work as a team to provide fast, reliable services that contribute to the growth and stability of our partners' businesses and support their journey toward achieving success with less effort and greater efficiency."
+      }
+    },
+    "whatChoice": {
+      "title": "Why choose Etmam?",
+      "subtitle": "Simplifying administrative and commercial procedures with clear and easy steps",
+      "features": {
+        "1": {
+          "title": "Integrated solutions",
+          "desc": "From company formation and licensing to business management, all your services are in one place."
+        },
+        "2": {
+          "title": "Continuous support",
+          "desc": "Our team is ready to help and answer your inquiries at any time."
+        },
+        "3": {
+          "title": "Smooth electronic procedures",
+          "desc": "Submit your request and complete your transactions online easily."
+        },
+        "4": {
+          "title": "Reliable and fast services",
+          "desc": "Professional execution saving you time and effort."
+        }
+      }
+    },
+    "whatIntro": {
+      "heading": "What do we offer at Etmam?",
+      "description": "At Etmam, we provide comprehensive services in company formation, licensing, and management to be",
+      "descriptionContinue": "your trusted partner at every stage of your business journey.",
+      "cards": {
+        "1": {
+          "title": "Fast company formation",
+          "description": "We start with you from the first step and provide fast company formation."
+        },
+        "2": {
+          "title": "Reliable licensing",
+          "description": "We help you obtain government licenses accurately and in full compliance."
+        },
+        "3": {
+          "title": "Professional management",
+          "description": "We enable you to manage your daily operations easily and focus on growth."
+        }
+      }
+    },
+    "aboutAds": {
+      "title": "Leading business and administrative solutions in the Kingdom",
+      "description": "We connect entrepreneurs, companies, and government entities to simplify procedures, save time, and support success.",
+      "stats": {
+        "1": "Startups supported",
+        "2": "Commercial licenses completed",
+        "3": "Administrative services completed"
+      }
+    },
+    "legal": {
+      "headerTitle": "Our Services",
+      "headerDescription": "Integrated solutions in formation, licensing, and management, delivered with ease and speed to support your business success.",
+      "mainHeading": "At Etmam, we offer a comprehensive range of premium residency services designed to simplify your journey and help you achieve your goals efficiently.",
+      "cardButton": "View Details",
+      "serviceTitle": "Ministry of Industry and Mineral Resources",
+      "serviceDescription": "Explore 11 services offered by the Ministry of Industry and Mineral Resources. We provide comprehensive support for all your needs."
+      ,"logoAlt": "Ministry of Industry and Mineral Resources logo"
+    },
+    "consulting": {
+      "headerTitle": "Our Services",
+      "headerDescription": "Integrated solutions in formation, licensing, and management, delivered with ease and speed to support your business success.",
+      "mainHeading": "At Etmam, we offer a comprehensive range of consulting services designed to simplify your journey and help you achieve your goals efficiently.",
+      "cardButton": "View Details"
+    },
+    "consultingServices": {
+      "cards": {
+        "1": {
+          "title": "Company Formation",
+          "description": "Start your project with confidence through company formation services and quick commercial registration."
+        },
+        "2": {
+          "title": "Company Formation",
+          "description": "Start your project with confidence through company formation services and quick commercial registration."
+        },
+        "3": {
+          "title": "Company Formation",
+          "description": "Start your project with confidence through company formation services and quick commercial registration."
+        },
+        "4": {
+          "title": "Company Formation",
+          "description": "Start your project with confidence through company formation services and quick commercial registration."
+        },
+        "5": {
+          "title": "Company Formation",
+          "description": "Start your project with confidence through company formation services and quick commercial registration."
+        },
+        "6": {
+          "title": "Company Formation",
+          "description": "Start your project with confidence through company formation services and quick commercial registration."
+        }
+      }
+    },
+    "service": {
+      "desc": {
+        "title": "Service Description",
+        "paragraph": "We offer comprehensive graphic design services including logo design, brochures, posters, and full visual identity for your company. Our professional design team ensures you get high quality designs aligned with the latest global trends."
+      },
+      "cards": {
+        "1": {
+          "title": "Save time and effort",
+          "subtitle": "We save you the trouble of finding designers and provide complete solutions."
+        },
+        "2": {
+          "title": "High professionalism",
+          "subtitle": "A team of experienced professional designers."
+        },
+        "3": {
+          "title": "Fast execution",
+          "subtitle": "We commit to deadlines and deliver on time."
+        }
+      },
+      "requirements": {
+        "title": "Requirements and Conditions",
+        "items": [
+          "A copy of the national ID or residency permit",
+          "Partner information (if forming a company)",
+          "National address",
+          "Proposed trade name"
+        ]
+      },
+      "steps": {
+        "heading": "Service Request Steps",
+        "subheading": "Three simple steps to get your service",
+        "items": {
+          "1": {
+            "title": "Choose the service",
+            "description": "Select the type of design required from our diverse service list."
+          },
+          "2": {
+            "title": "Submit the request online",
+            "description": "Complete the form with the required details and attach the necessary files."
+          },
+          "3": {
+            "title": "Completion",
+            "description": "Our team contacts you to deliver on the agreed schedule."
+          }
+        }
+      },
+      "pricing": {
+        "heading": "Pricing and Duration",
+        "items": {
+          "0": "Starts from 2000 SAR",
+          "1": "3 to 5 working days\nfor completing procedures"
+        }
+      },
+      "questions": {
+        "heading": "Frequently Asked Questions",
+        "items": {
+          "1": {
+            "question": "How long does service completion take?",
+            "answer": "It usually takes 3 to 5 working days depending on the service type."
+          },
+          "2": {
+            "question": "Do I need to attend in person?",
+            "answer": "No, most procedures can be handled electronically."
+          },
+          "3": {
+            "question": "Does the price include all government fees?",
+            "answer": "No, government fees are calculated separately."
+          },
+          "4": {
+            "question": "Can I modify the information after service completion?",
+            "answer": "Yes, you can submit a modification request according to available procedures."
+          },
+          "5": {
+            "question": "Are there additional fees?",
+            "answer": "All costs are clarified before starting the process."
+          }
+        }
+      }
+    },
+    "form": {
+      "namePlaceholder": "Full name",
+      "emailPlaceholder": "Email address",
+      "commentPlaceholder": "Write a comment",
+      "saveInfo": "Save my name, email, and website in this browser for the next time I comment.",
+      "submitComment": "Post Comment"
+    }
+  },
+  "packages": {
+    "header": {
+      "title": "Packages",
+      "description": "Flexible packages for individuals and companies, with full pricing transparency and integrated services."
+    },
+    "plans": {
+      "sectionTitle": "Human Resources",
+      "sectionDescription": "Choose the package that fits all your business needs.",
+      "badge": "Pro",
+      "price": "$19",
+      "period": "/month",
+      "cardDescription": "The ideal package for managing human resources and all your business needs with ease and efficiency.",
+      "button": "Request Package",
+      "features": {
+        "1": "Company Formation",
+        "2": "Commercial Registration",
+        "3": "Free Consultation"
+      }
+    },
+    "request": {
+      "title": "Book Your Free Consultation",
+      "description": "Fill out the form now and let the Etmam team, with its experience in company formation and administrative services, identify the best solution for your business needs.\nWe'll build a complete action plan that handles government procedures step by step.\nThat way, you can start faster with less effort.",
+      "fields": {
+        "name": {
+          "label": "Full Name",
+          "placeholder": "Enter your full name"
+        },
+        "company": {
+          "label": "Company Name",
+          "placeholder": "Enter your company name"
+        },
+        "email": {
+          "label": "Email Address",
+          "placeholder": "name@example.com"
+        },
+        "phone": {
+          "label": "Mobile Number",
+          "placeholder": "+9665xxxxxxx"
+        },
+        "language": {
+          "label": "Preferred Language",
+          "placeholder": "Arabic / English"
+        },
+        "time": {
+          "label": "Preferred Contact Time",
+          "placeholder": "e.g. 9:00 AM - 1:00 PM"
+        },
+        "service": {
+          "label": "Service Type",
+          "placeholder": "Choose a service"
+        },
+        "notes": {
+          "label": "Notes",
+          "placeholder": "Write your notes or request details"
+        }
+      },
+      "submitButton": "Send Message"
+    },
+    "paymentMethods": {
+      "title": "The first choice for leading companies, creators, and suppliers"
+    }
+  },
+  "offers": {
+    "header": {
+      "title": "Our Offers",
+      "description": "Discover our latest offers and exclusive packages designed to meet your needs at the best prices."
+    },
+    "detail": {
+      "badge": "Offer details",
+      "viewButton": "View details",
+      "requestTitle": "Want this offer?",
+      "requestDescription": "Open the contact page and we will take your request from there.",
+      "requestButton": "Request now",
+      "backButton": "Back to offers",
+      "contactHint": "The subject will be prefilled so you can send the request faster.",
+      "fallbackTopic": "Offer request"
+    },
+    "cards": {
+      "1": {
+        "title": "Saudi National Day Offer",
+        "description": "A festive design that captures attention and gives your campaign a strong presence.",
+        "alt": "Saudi National Day offer"
+      },
+      "2": {
+        "title": "Premium Branding in Bold Colors",
+        "description": "A refined visual identity for brands that want to stand out.",
+        "alt": "Premium branding offer"
+      },
+      "3": {
+        "title": "Special Discount on Selected Packages",
+        "description": "Take advantage of a limited-time offer and get more value for less.",
+        "alt": "Special discount on selected packages"
+      },
+      "4": {
+        "title": "Visual Identity with a Premium Feel",
+        "description": "A great fit for campaigns that need a polished, professional presence.",
+        "alt": "Visual identity with a premium feel"
+      },
+      "5": {
+        "title": "Celebrating Our Roots",
+        "description": "A fitting design for national seasons and special events.",
+        "alt": "Celebrating our roots"
+      },
+      "6": {
+        "title": "10% Offer for New Projects",
+        "description": "Start confidently with a discount that makes your first step easier.",
+        "alt": "10 percent offer for new projects"
+      }
+    }
+  },
+  "conditions": {
+    "title": "Terms and Conditions",
+    "description": "The digital platform is designed to facilitate business start-up and company formation, providing administrative services in a professional and efficient way.",
+    "sections": {
+      "1": {
+        "title": "Accounts",
+        "items": {
+          "1": "The user is fully responsible for the accuracy of information provided when creating an account.",
+          "2": "Account login details and credentials must not be shared with others.",
+          "3": "The platform may suspend or close the account if any irregular activity is detected."
+        }
+      },
+      "2": {
+        "title": "Content",
+        "items": {
+          "1": "The user is responsible for the accuracy and validity of content, data, and information they publish.",
+          "2": "Publishing or sharing any material that violates laws or intellectual property rights is prohibited."
+        }
+      },
+      "3": {
+        "title": "Permitted Usage",
+        "items": {
+          "1": "Using the platform for any illegal purpose or that harms public order is prohibited.",
+          "2": "The service must be used in a way that protects data safety and prevents abuse of others."
+        }
+      },
+      "4": {
+        "title": "Liability",
+        "items": {
+          "1": "The platform is not responsible for indirect damages or loss of profits resulting from service use.",
+          "2": "The service may not always be available, and there is no guarantee of uninterrupted operation."
+        }
+      },
+      "5": {
+        "title": "Privacy",
+        "items": {
+          "1": "Personal information is handled confidentially and is not shared with third parties except as required by law.",
+          "2": "The privacy policy contains details about data collection, use, and storage."
+        }
+      },
+      "6": {
+        "title": "Updates",
+        "items": {
+          "1": "These terms and conditions may be modified at any time with the updated version published on the platform.",
+          "2": "Continued use after a modification constitutes acceptance of the new terms."
+        }
+      }
+    },
+    "note": "Please read these terms and conditions carefully. Your use of the platform or any of its services constitutes your full agreement to comply. If you do not agree with any of these terms, please refrain from using the platform."
+  },
+  "contact": {
+    "header": {
+      "title": "Contact Us",
+      "description": "We're here to answer your questions and support you at every step. Get in touch now."
+    },
+    "section": {
+      "title": "Contact Us",
+      "description": "Fill out the form or use the contact details beside it, and our team will get back to you as soon as possible."
+    },
+    "info": {
+      "phone": {
+        "label": "Phone Number",
+        "value": "+012000000000"
+      },
+      "whatsapp": {
+        "label": "WhatsApp",
+        "value": "+012000000000"
+      },
+      "email": {
+        "label": "Email Address",
+        "value": "Etmam@gmail.com"
+      },
+      "location": {
+        "label": "Location",
+        "value": "Egypt, Cairo"
+      }
+    },
+    "form": {
+      "name": {
+        "label": "Name",
+        "placeholder": "Enter your name"
+      },
+      "email": {
+        "label": "Email Address",
+        "placeholder": "name@example.com"
+      },
+      "subject": {
+        "label": "Subject",
+        "placeholder": "Enter the subject"
+      },
+      "message": {
+        "label": "Message",
+        "placeholder": "Write your message here..."
+      },
+      "submit": "Send"
+    }
+  }
+}
